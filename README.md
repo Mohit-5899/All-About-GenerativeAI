@@ -4,7 +4,11 @@
 
 Welcome to Quanta AI Labs' exclusive intelligence hub, where we dissect the inner workings of Generative AI. This isn't just another tool list — it's your strategic advantage in understanding and leveraging the quantum mechanics of artificial intelligence. Discover 100+ battle-tested frameworks, cutting-edge libraries, and proprietary insights that power the next generation of AI systems.
 
-[![Quanta AI Labs](https://img.shields.io/badge/Quanta%20AI%20Labs-Intelligence%20Hub-purple?style=for-the-badge&logo=atom)](https://www.quantaailabs.com/)
+<div align="center">
+  <a href="https://www.quantaailabs.com/">
+    <img src="banner.png" alt="Quanta AI Labs - What's Inside Generative AI?" width="100%">
+  </a>
+</div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Quantum%20Intelligence-Level%20∞-ff69b4?style=for-the-badge&logo=atom" alt="Quantum Intelligence">
