@@ -366,7 +366,8 @@ Exclusive quantum AI research, breakthrough analyses, and intelligence architect
 
 ### 🔗 Quantum Social
 [![Follow Quanta AI Labs](https://img.shields.io/badge/Follow-Quanta%20AI%20Labs-purple?style=for-the-badge&logo=atom)](https://twitter.com/quantaailabs)
-[![LinkedIn Quantum Network](https://img.shields.io/badge/LinkedIn-Quantum%20Network-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/company/quanta-ai-labs)
+[![LinkedIn Quantum Network](https://img.shields.io/badge/LinkedIn-Quantum%20Network-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohit-mandawat/)
+[![Founder LinkedIn](https://img.shields.io/badge/Connect-Mohit%20Mandawat-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohit-mandawat/)
 
 ---
 
